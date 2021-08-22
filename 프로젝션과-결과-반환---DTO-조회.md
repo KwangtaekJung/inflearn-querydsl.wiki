@@ -35,7 +35,7 @@ List<MemberDto> result = em.createQuery(
 - 다음 3가지 방법 지원  
   - 프로퍼티 접근 : 기본 생성자 필요, setter 필요
   - 필드 직접 접근 : 기본 생성자 필요
-  - 생성자 사용
+  - 생성자 사용 : 기본 생성자는 없어도 됨.
 > 기본 생성자 필요한 케이스에서 기본 생성자가 엇을 경우 다음 exception 발생.
 ```
 Caused by: java.lang.NoSuchMethodException: study.querydsl.dto.MemberDto.<init>()
