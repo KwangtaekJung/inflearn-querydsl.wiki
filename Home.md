@@ -81,7 +81,7 @@
 - [[SQL function 호출하기]]
 08 : 22
 
-#### 섹션 5. 실무 활용 - 순수 JPA와 Querydsl]]
+#### 섹션 5. 실무 활용 - 순수 JPA와 Querydsl
 4 강의
 53 : 20
 - [[순수 JPA 리포지토리와 Querydsl]]
