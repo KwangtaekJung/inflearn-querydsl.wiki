@@ -14,14 +14,15 @@ t.name='teamA'
 */
 @Test
 public void join_on_filtering() throws Exception {
-List<Tuple> result = queryFactory
-.select(member, team)
-.from(member)
-.leftJoin(member.team, team).on(team.name.eq("teamA"))
-.fetch();
-for (Tuple tuple : result) {
-System.out.println("tuple = " + tuple);
-}
+  List<Tuple> result = queryFactory
+    .select(member, team)
+    .from(member)
+    .leftJoin(member.team, team).on(team.name.eq("teamA"))
+    .fetch();
+
+  for (Tuple tuple : result) {
+    System.out.println("tuple = " + tuple);
+  }
 }
 ```
 #### 결과
@@ -46,16 +47,17 @@ where 절에서 필터링 하는 것과 기능이 동일하다. 따라서 on 절
 */
 @Test
 public void join_on_no_relation() throws Exception {
-em.persist(new Member("teamA"));
-em.persist(new Member("teamB"));
-List<Tuple> result = queryFactory
-.select(member, team)
-.from(member)
-.leftJoin(team).on(member.username.eq(team.name))
-.fetch();
-for (Tuple tuple : result) {
-System.out.println("t=" + tuple);
-}
+  em.persist(new Member("teamA"));
+  em.persist(new Member("teamB"));
+  List<Tuple> result = queryFactory
+    .select(member, team)
+    .from(member)
+    .leftJoin(team).on(member.username.eq(team.name))
+    .fetch();
+
+  for (Tuple tuple : result) {
+    System.out.println("t=" + tuple);
+  }
 }
 ```
 - 하이버네이트 5.1부터 on 을 사용해서 서로 관계가 없는 필드로 외부 조인하는 기능이 추가되었다. 물론
