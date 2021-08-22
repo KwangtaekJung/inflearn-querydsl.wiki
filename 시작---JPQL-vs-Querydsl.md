@@ -69,6 +69,7 @@ public class QuerydslBasicTest {
 
   @PersistenceContext
   EntityManager em;
+
   JPAQueryFactory queryFactory;
 
   @BeforeEach
@@ -81,6 +82,7 @@ public class QuerydslBasicTest {
   public void startQuerydsl2() {
     //member1을 찾아라.
     QMember m = new QMember("m");
+
     Member findMember = queryFactory
         .select(m)
         .from(m)
