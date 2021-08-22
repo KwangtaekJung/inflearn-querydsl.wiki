@@ -36,6 +36,12 @@ List<MemberDto> result = em.createQuery(
   - 프로퍼티 접근
   - 필드 직접 접근
   - 생성자 사용
+  - 기본 생성자 필요함. 없을 경우 다음 exception 발생.
+    ```
+    Caused by: java.lang.NoSuchMethodException: study.querydsl.dto.MemberDto.<init>()
+    	at java.base/java.lang.Class.getConstructor0(Class.java:3349)
+      	at java.base/java.lang.Class.newInstance(Class.java:556)
+    ```
 
 #### 프로퍼티 접근 - Setter
 ```java
@@ -46,7 +52,10 @@ List<MemberDto> result = queryFactory
   .from(member)
   .fetch();
 ```
+
+
 #### 필드 직접 접근
+- setter 필요 없음. 기본 생성자는 기본적으로 있어야 함.
 ```java
 List<MemberDto> result = queryFactory
   .select(Projections.fields(MemberDto.class,
