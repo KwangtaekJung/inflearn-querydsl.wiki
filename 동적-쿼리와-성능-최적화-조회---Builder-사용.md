@@ -1,4 +1,6 @@
 ### 동적 쿼리와 성능 최적화 조회 - Builder 사용
+- 기본 조인 + 프로젝션 DTO 반환 + 동적 쿼리
+
 #### MemberTeamDto - 조회 최적화용 DTO 추가
 ```java
 package study.querydsl.dto;
