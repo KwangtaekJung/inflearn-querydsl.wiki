@@ -6,7 +6,6 @@ public class MemberJpaRepository {
   private final EntityManager em;
   private final JPAQueryFactory queryFactory;
 
-  //@RequiredArgsConstructor로 대체 가능
   public MemberJpaRepository(EntityManager em) {
     this.em = em;
     this.queryFactory = new JPAQueryFactory(em);
