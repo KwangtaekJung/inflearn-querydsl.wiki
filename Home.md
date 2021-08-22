@@ -47,7 +47,8 @@
 04 : 12
 - [[집합]]
 08 : 27
-#### Spring Data JPA에는 join 관련해서 별다른 특화 기능을 제공하지 않는다??
+#### Spring Data JPA에는 join 관련해서 별다른 편리 기능을 제공하지 않는다.(??)
+--> JPQL의 join 문법을 이용하여 join 한다.
 --> join fetch를 간편하게 사용할 수 있는 @EntityGraph 정도 지원함.
 - [[조인 - 기본 조인]]
 09 : 32
