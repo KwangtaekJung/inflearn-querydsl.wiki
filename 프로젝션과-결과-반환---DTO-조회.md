@@ -33,15 +33,15 @@ List<MemberDto> result = em.createQuery(
 ### Querydsl 빈 생성(Bean population)
 - 결과를 DTO 반환할 때 사용  
 - 다음 3가지 방법 지원  
-  - 프로퍼티 접근
-  - 필드 직접 접근
+  - 프로퍼티 접근 : 기본 생성자 필요, setter 필요
+  - 필드 직접 접근 : 기본 생성자 필요
   - 생성자 사용
-  - 기본 생성자 필요함. 없을 경우 다음 exception 발생.
-    ```
-    Caused by: java.lang.NoSuchMethodException: study.querydsl.dto.MemberDto.<init>()
-    	at java.base/java.lang.Class.getConstructor0(Class.java:3349)
-      	at java.base/java.lang.Class.newInstance(Class.java:556)
-    ```
+> 기본 생성자 필요한 케이스에서 기본 생성자가 엇을 경우 다음 exception 발생.
+```
+Caused by: java.lang.NoSuchMethodException: study.querydsl.dto.MemberDto.<init>()
+	at java.base/java.lang.Class.getConstructor0(Class.java:3349)
+  	at java.base/java.lang.Class.newInstance(Class.java:556)
+```
 
 #### 프로퍼티 접근 - Setter
 ```java
