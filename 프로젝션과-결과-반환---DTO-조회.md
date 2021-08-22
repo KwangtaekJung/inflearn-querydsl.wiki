@@ -4,24 +4,27 @@ MemberDto
 ```java
 package study.querydsl.dto;
 import lombok.Data;
+
 @Data
 public class MemberDto {
-private String username;
-private int age;
-public MemberDto() {
-}
-public MemberDto(String username, int age) {
-this.username = username;
-this.age = age;
-}
+  private String username;
+  private int age;
+
+  public MemberDto() {
+  }
+
+  public MemberDto(String username, int age) {
+    this.username = username;
+    this.age = age;
+  }
 }
 ```
 #### 순수 JPA에서 DTO 조회 코드
 ```java
 List<MemberDto> result = em.createQuery(
-"select new study.querydsl.dto.MemberDto(m.username, m.age) " +
-"from Member m", MemberDto.class)
-.getResultList();
+    "select new study.querydsl.dto.MemberDto(m.username, m.age) " +
+    "from Member m", MemberDto.class)
+    .getResultList();
 ```
 - 순수 JPA에서 DTO를 조회할 때는 new 명령어를 사용해야함
 - DTO의 package이름을 다 적어줘야해서 지저분함
@@ -67,11 +70,11 @@ private int age;
 List<UserDto> fetch = queryFactory
   .select(Projections.fields(UserDto.class,
       member.username.as("name"),
-      ExpressionUtils.as(
-      JPAExpressions
-      .select(memberSub.age.max())
-      .from(memberSub), "age")
-      )
+          ExpressionUtils.as(
+              JPAExpressions
+                  .select(memberSub.age.max())
+                  .from(memberSub), "age")
+          )
   ).from(member)
   .fetch();
 ```
