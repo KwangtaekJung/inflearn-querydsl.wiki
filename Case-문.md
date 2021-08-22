@@ -1,5 +1,7 @@
 ### Case 문
-select, 조건절(where), order by에서 사용 가능
+select, 조건절(where), order by에서 사용 가능  
+> 쿼리쪽을 복잡하게 만들지 말고, 일단 단순하게 조회해온 후 애플리케이션 로직에서 조작하라.  
+> java의 stream 등을 이용하여 데이터를 다양하게 조작할 수 있다!!!
 
 #### 단순한 조건
 ```java
