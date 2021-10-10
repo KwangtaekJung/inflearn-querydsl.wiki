@@ -32,6 +32,13 @@ List<MemberDto> result = em.createQuery(
 - DTO의 package이름을 다 적어줘야해서 지저분함
 - 생성자 방식만 지원함
 
+#### Spring Data JPA에서 DTO 조회
+```java
+@Query("select new study.datajpa.dto.MemberDto(m.id, m.username, t.name) " + "from Member m join m.team t")
+List<MemberDto> findMemberDto();
+```
+- DTO로 직접 조회 하려면 JPA의 new 명령어를 사용해야 한다. 그리고 생성자가 맞는 DTO가 필요하다. (JPA와 사용방식이 동일하다.)
+
 ### Querydsl 빈 생성(Bean population)
 - 결과를 DTO 반환할 때 사용  
 - 다음 3가지 방법 지원  
