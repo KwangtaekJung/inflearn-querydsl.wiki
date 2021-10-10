@@ -66,6 +66,7 @@
 #### 섹션 4. 중급 문법
 7 강의
 75 : 25
+- 참고: [querydsl에서 projection 다루기](https://devkingdom.tistory.com/253)
 - [[프로젝션과 결과 반환 - 기본]]
 06 : 33
 - [[프로젝션과 결과 반환 - DTO 조회]]
