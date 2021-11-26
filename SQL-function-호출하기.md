@@ -1,5 +1,6 @@
 ## SQL function 호출하기
 SQL function은 JPA와 같이 Dialect에 등록된 내용만 호출할 수 있다.  
+
 #### member -> M으로 변경하는 replace 함수 사용
 ```java
 String result = queryFactory
@@ -9,6 +10,12 @@ String result = queryFactory
     .from(member)
     .fetchFirst();
 ```
+
+#### 공백 제거
+```java
+Expressions.stringTemplate("replace({0},' ','')", column_name)
+```
+
 #### 소문자로 변경해서 비교해라.
 ```java
 .select(member.username)
