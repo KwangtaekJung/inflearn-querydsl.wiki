@@ -34,3 +34,24 @@ lower 같은 ansi 표준 함수들은 querydsl이 상당부분 내장하고 있�
 ```java
  Expressions.stringTemplate("DATE_FORMAT({0}, {1})",contents.startDisplayTime, "%Y-%m-%d %H:%i")
 ```
+
+
+### 참고
+```java
+  @Test
+  public void factoryMethods2() {
+    Template template = TemplateFactory.DEFAULT.create("");
+    Expression<Boolean> arg = ConstantImpl.create(true);
+
+    Expressions.booleanTemplate(template, arg);
+    Expressions.comparableTemplate(String.class, template, arg);
+    Expressions.dateTemplate(Date.class, template, arg);
+    Expressions.dateTimeTemplate(Date.class, template, arg);
+    Expressions.enumTemplate(PropertyType.class, template, arg);
+    Expressions.numberTemplate(Integer.class, template, arg);
+    Expressions.template(Object.class, template, arg);
+    Expressions.stringTemplate(template, arg);
+    Expressions.timeTemplate(Time.class, template, arg);
+  }
+}
+```
