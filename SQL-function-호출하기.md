@@ -23,7 +23,7 @@ lower 같은 ansi 표준 함수들은 querydsl이 상당부분 내장하고 있�
 ```
 
 
-### 날짜 포멧 변경: "%Y-%m-%d %H:%i:%s" 인 형태에서 "%Y-%m-%d %H" 으로 변경하는 경우
+#### 날짜 포멧 변경: "%Y-%m-%d %H:%i:%s" 인 형태에서 "%Y-%m-%d %H" 으로 변경하는 경우
 ```java
  Expressions.stringTemplate("DATE_FORMAT({0}, {1})",contents.startDisplayTime, "%Y-%m-%d %H:%i")
 ```
