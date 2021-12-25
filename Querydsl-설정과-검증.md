@@ -139,3 +139,6 @@ class QuerydslApplicationTests {
 - lombok이 정상 동작 하는가?
 
 > 참고: 스프링 부트에 아무런 설정도 하지 않으면 h2 DB를 메모리 모드로 JVM안에서 실행한다.
+
+### 참고
+- Spring Boot와 QueryDSL 연동하기 with Maven: https://velog.io/@woo0_hooo/Spring-Boot%EC%99%80-QueryDSL-%EC%97%B0%EB%8F%99%ED%95%98%EA%B8%B0
