@@ -127,3 +127,4 @@
 
 ## 참고
 - [QueryDSL을 효과적으로 실무에 적용하기 위한 고민](https://dico.me/java/articles/290/ko)
+- [[com.springframework.data.jpa.repository.support 코드분석]]
