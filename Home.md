@@ -126,5 +126,6 @@
 21 : 03
 
 ## 참고
+- [Querydsl Repository 확장에 대한 고찰](https://velog.io/@shining_dr/Querydsl-Repository-expansion)
 - [QueryDSL을 효과적으로 실무에 적용하기 위한 고민](https://dico.me/java/articles/290/ko)
 - [[com.springframework.data.jpa.repository.support 코드분석]]
