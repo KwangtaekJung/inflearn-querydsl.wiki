@@ -124,3 +124,6 @@
 13 : 31
 - [[Querydsl 지원 클래스 직접 만들기]]
 21 : 03
+
+## 참고
+- [QueryDSL을 효과적으로 실무에 적용하기 위한 고민](https://dico.me/java/articles/290/ko)
