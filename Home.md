@@ -60,7 +60,7 @@
 - [[상수, 문자 더하기]]
 04 : 19
 
-#### 섹션 4. 중급 문법
+#### [[섹션 4. 중급 문법]]
 7 강의
 75 : 25
 - 참고: [querydsl에서 projection 다루기](https://devkingdom.tistory.com/253)
