@@ -49,7 +49,7 @@
 08 : 27
 - [조인 - 기본 조인](https://github.com/KwangtaekJung/inflearn-querydsl/wiki/%EC%84%B9%EC%85%98-3.-%EA%B8%B0%EB%B3%B8-%EB%AC%B8%EB%B2%95#%EC%A1%B0%EC%9D%B8---%EA%B8%B0%EB%B3%B8-%EC%A1%B0%EC%9D%B8)
 09 : 32
-- [[조인 - on절]]
+- [조인 - on절](섹션-3.-기본-문법#조인---on절)
 17 : 00
 - [[조인 - 페치 조인]]
 06 : 05
